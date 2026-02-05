@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Hi Ashish ❤️</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      background: #ffe6f0;
+      padding-top: 40px;
+    }
+    img {
+      max-width: 90%;
+      border-radius: 12px;
+    }
+    button {
+      font-size: 20px;
+      padding: 12px 24px;
+      margin: 15px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+  </style>
+  <script>
+    function showYes() {
+      document.getElementById("pic").src = "yes.png";
+    }
+    function showNo() {
+      document.getElementById("pic").src = "no.png";
+    }
+  </script>
+</head>
+<body>
+
+<img id="pic" src="main.png">
+
+<br>
+
+<button onclick="showYes()">Yes ❤️</button>
+<button onclick="showNo()">No 😢</button>
+
+</body>
+</html>
